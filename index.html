@@ -1,76 +1,14 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Галерея — Задание 7</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <main class="page">
-    <section class="gallery" aria-labelledby="gallery-title">
-      <h1 id="gallery-title">Галерея изображений</h1>
-      <p class="description">Используйте стрелки, чтобы листать галерею.</p>
-
-      <div class="slider">
-        <button
-          class="slider-button slider-button-prev"
-          id="prev-button"
-          type="button"
-          aria-label="Предыдущая страница"
-        >
-          <span aria-hidden="true">&#8592;</span>
-        </button>
-
-        <div class="slider-viewport" id="slider-viewport">
-          <div class="slider-track" id="slider-track">
-            <figure class="slide">
-              <img src="1.jpg" alt="Пейзаж с архитектурой, мостом и горами">
-            </figure>
-            <figure class="slide">
-              <img src="2.jpg" alt="Пейзаж с большим деревом и ручьём">
-            </figure>
-            <figure class="slide">
-              <img src="3.jpg" alt="Пейзаж с сосной у виллы">
-            </figure>
-            <figure class="slide">
-              <img src="4.jpg" alt="Лесной пейзаж с солнечным светом">
-            </figure>
-            <figure class="slide">
-              <img src="5.jpg" alt="Пейзаж с большим деревом под облачным небом">
-            </figure>
-            <figure class="slide">
-              <img src="6.jpg" alt="Весенний пейзаж с деревьями у воды">
-            </figure>
-            <figure class="slide">
-              <img src="7.jpg" alt="Горный пейзаж с озером">
-            </figure>
-            <figure class="slide">
-              <img src="8.jpg" alt="Лесной пейзаж с дорогой и экипажем">
-            </figure>
-          </div>
-        </div>
-
-        <button
-          class="slider-button slider-button-next"
-          id="next-button"
-          type="button"
-          aria-label="Следующая страница"
-        >
-          <span aria-hidden="true">&#8594;</span>
-        </button>
-      </div>
-
-      <div class="pager" aria-live="polite">
-        <span id="pager-text">Страница 1 из 8</span>
-        <div
-          class="pager-dots"
-          id="pager-dots"
-          aria-label="Страницы галереи"
-        ></div>
-      </div>
-    </section>
-  </main>
-</body>
-</html>
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Drupal-coder — поддержка и развитие сайтов на Drupal"><title>Drupal-coder — поддержка сайтов на Drupal</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body><header class="hero" id="top"><video class="hero-video" autoplay muted loop playsinline poster="img/laptop.png"><source src="img/video.mp4" type="video/mp4"></video><div class="hero-shade"></div><div class="container hero-inner"><nav class="nav" aria-label="Основное меню"><a class="brand" href="#top"><img src="img/drupal-coder.svg" alt="Drupal-coder"></a><button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button><div class="nav-links" id="nav-links"><a href="#support">Поддержка</a><div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Администрирование <span>⌄</span></button><div class="drop-menu"><a href="#services">Услуги</a><a href="#expertise">Экспертиза</a><a href="#pricing">Тарифы</a></div></div><a href="#cases">Проекты</a><a href="#team">Команда</a><a href="#reviews">Отзывы</a><a href="#contact">Контакты</a></div></nav><div class="hero-grid"><div><p class="eyebrow">Drupal-coder</p><h1>Поддержка сайтов на Drupal</h1><p class="hero-lead">Сопровождение, развитие и техническая поддержка проектов любой сложности</p><a class="btn btn-outline" href="#pricing">Тарифы поддержки</a></div><div class="stats"><div><strong>#1</strong><span>Экспертиза в Drupal</span></div><div><strong>3+</strong><span>Ключевых направления</span></div><div><strong>14</strong><span>Лет опыта</span></div><div><strong>50+</strong><span>Специалистов</span></div><div><strong>90 000+</strong><span>Часов разработки</span></div><div><strong>300+</strong><span>Реализованных проектов</span></div></div></div></div></header>
+<main><section class="section" id="services"><div class="container"><h2 class="section-title narrow">13 лет совершенствуем компетенции в Drupal поддержке!</h2><p class="section-intro">Разрабатываем, поддерживаем и развиваем сайты на Drupal. Решаем задачи бизнеса с помощью современных веб-технологий.</p><div class="services-grid" id="service-grid"></div></div></section>
+<section class="section support" id="support"><div class="container"><h2 class="section-title centered">Поддержка<br>от Drupal-coder</h2><div class="support-grid" id="support-grid"></div></div></section>
+<section class="expertise" id="expertise"><div class="container expertise-layout"><img class="laptop" src="img/laptop.png" alt="Панель управления и аналитика на ноутбуке" loading="lazy"><div><h2>Экспертиза в Drupal,<br>опыт 14 лет!</h2><div class="expertise-grid"><p>Только проверенные решения и современные технологии</p><p>Поддержка и развитие сложных проектов</p><p>Гибкая организация работы с командой</p><p>Прозрачность и контроль выполнения задач</p></div></div></div></section>
+<section class="section pricing" id="pricing"><div class="container"><h2 class="section-title centered">Тарифы</h2><div class="pricing-grid"><article class="price-card"><h3>Стартовый</h3><ul><li>Консультации по работе сайта</li><li>Исправление ошибок</li><li>Мониторинг работоспособности</li><li>Рекомендации по развитию</li></ul><a class="btn btn-line" href="#contact">Оставить заявку</a></article><article class="price-card featured"><h3>Бизнес</h3><ul><li>Регулярная техническая поддержка</li><li>Обновления и исправления</li><li>Развитие функциональности</li><li>Приоритетная обработка задач</li></ul><a class="btn btn-solid" href="#contact">Оставить заявку</a></article><article class="price-card"><h3>VIP</h3><ul><li>Индивидуальные условия</li><li>Выделенная команда</li><li>Приоритетная коммуникация</li><li>Комплексное сопровождение</li></ul><a class="btn btn-line" href="#contact">Оставить заявку</a></article></div><p class="pricing-note">Подберём оптимальный формат поддержки под ваши задачи и бюджет.</p></div></section>
+<section class="section benefits"><div class="container"><h2 class="section-title">Наши профессиональные разработчики выполняют быстро любые задачи</h2><div class="benefit-grid"><div><img src="img/support1.svg" alt=""><strong>от 1ч</strong><p>Решение небольших задач</p></div><div><img src="img/support2.svg" alt=""><strong>от 20ч</strong><p>Поддержка и развитие проекта</p></div><div><img src="img/support3.svg" alt=""><strong>от 8ч</strong><p>Реакция на срочные обращения</p></div></div></div></section>
+<section class="section team" id="team"><div class="container"><h2 class="section-title centered">Команда</h2><div class="team-grid"><article><img src="img/IMG_2522_0.jpg" alt="Участник команды"><h3>Руководитель проектов</h3><p>Организация разработки и взаимодействие с клиентами</p></article><article><img src="img/IMG_2474_1.jpg" alt="Участник команды"><h3>Drupal-разработчик</h3><p>Разработка и поддержка сайтов</p></article><article><img src="img/IMG_9971_16.jpg" alt="Участник команды"><h3>Ведущий разработчик</h3><p>Архитектура и сложные интеграции</p></article><article><img src="img/IMG_2539_0.jpg" alt="Участник команды"><h3>Менеджер проектов</h3><p>Контроль сроков и качества</p></article><article><img src="img/IMG_2472_0.jpg" alt="Участник команды"><h3>Специалист поддержки</h3><p>Решение задач и сопровождение</p></article></div><a href="#contact" class="btn btn-line centered-button">Связаться с командой</a></div></section>
+<section class="section cases" id="cases"><div class="container"><h2 class="section-title centered">Последние кейсы</h2><div class="cases-grid"><article class="case large"><img src="img/laptop.png" alt="Веб-проект на экране ноутбука"><div><h3>Развитие корпоративного портала</h3><p>Обновление, поддержка и оптимизация Drupal-проекта</p></div></article><article class="case dark"><h3>Аналитика и производительность</h3><p>Улучшение скорости и удобства работы</p></article><article class="case accent"><h3>Интеграции и автоматизация</h3><p>Новые инструменты для бизнеса</p></article><article class="case dark"><h3>Поддержка высоконагруженных сайтов</h3><p>Стабильность и безопасность</p></article><article class="case"><h3>Разработка новых возможностей</h3><p>От идеи до реализации</p></article></div></div></section>
+<section class="section reviews" id="reviews"><div class="container"><h2 class="section-title centered">Отзывы</h2><div class="review-card"><div class="review-content"><div class="review-mark">“</div><p id="review-text">Команда внимательно относится к задачам и помогает развивать проект. Ценим профессиональный подход и оперативную обратную связь.</p><strong id="review-author">Отзыв клиента</strong></div><div class="review-controls"><button id="review-prev" type="button" aria-label="Предыдущий отзыв">‹</button><span id="review-count">01 / 03</span><button id="review-next" type="button" aria-label="Следующий отзыв">›</button></div></div></div></section>
+<section class="section clients"><div class="container"><h2 class="section-title centered">С нами работают</h2><p class="section-intro centered">Доверие клиентов — результат качественной работы и долгосрочного сотрудничества.</p><div class="client-grid"><img src="img/logo_0.png" alt="Логотип клиента"><img src="img/logo_2.png" alt="Логотип клиента"><img src="img/farbors_ru.jpg" alt="Логотип клиента"><img src="img/lpcma_rus_v4.jpg" alt="Логотип клиента"><img src="img/cableman_ru.png" alt="Логотип клиента"><img src="img/nashagazeta_ch.png" alt="Логотип клиента"><img src="img/logo-estee.png" alt="Логотип клиента"><img src="img/logo.png" alt="Логотип клиента"></div></div></section>
+<section class="section faq" id="faq"><div class="container"><h2 class="section-title centered">FAQ</h2><div class="faq-list"><details open><summary>Что входит в техническую поддержку Drupal-сайта?</summary><p>Мониторинг работоспособности, исправление ошибок, обновления, консультации и доработка функциональности по согласованному тарифу.</p></details><details><summary>Как организована работа с задачами?</summary><p>Мы согласовываем приоритеты, сроки и объём работ, а затем информируем о ходе выполнения.</p></details><details><summary>Можно ли заказать разовую доработку?</summary><p>Да. Опишите задачу в форме ниже — мы уточним детали и предложим решение.</p></details><details><summary>Поддерживаете ли вы сложные проекты?</summary><p>Да, в том числе проекты с интеграциями, нестандартной логикой и высокой нагрузкой.</p></details><details><summary>Как начать сотрудничество?</summary><p>Оставьте заявку через форму обратной связи, и мы обсудим ваш проект.</p></details></div></div></section></main>
+<footer class="footer" id="contact"><div class="container footer-grid"><div><h2>Оставить заявку на поддержку сайта</h2><p>Расскажите о вашем проекте — мы свяжемся с вами и предложим подходящий формат работы.</p><p class="footer-contact"><a href="tel:88002222673">8 800 222-26-73</a><br><a href="mailto:info@drupal-coder.ru">info@drupal-coder.ru</a></p></div><form id="contact-form" class="contact-form" novalidate><label><span class="sr-only">Ваше имя</span><input name="name" placeholder="Ваше имя" required minlength="2"></label><label><span class="sr-only">Телефон</span><input name="phone" type="tel" placeholder="Телефон" required></label><label><span class="sr-only">Электронная почта</span><input name="email" type="email" placeholder="E-mail" required></label><label><span class="sr-only">Комментарий</span><textarea name="message" rows="4" placeholder="Ваш комментарий" required></textarea></label><label class="consent"><input type="checkbox" name="consent" required><span>Согласен на обработку персональных данных для ответа на обращение</span></label><button class="btn btn-solid" type="submit">Оставить заявку</button><p id="form-status" class="form-status" role="status" aria-live="polite"></p></form></div><div class="container footer-bottom">© Drupal-coder. Учебный проект по макету.</div></footer></body></html>
